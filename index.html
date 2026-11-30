@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Opportunity Hub</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#18263c}
+header{background:#071d3b;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:21px;font-weight:bold;color:#f3c65b}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{background:linear-gradient(120deg,#071d3b,#14558a);color:white;text-align:center;padding:75px 20px}
+.hero h1{font-size:36px;margin:0 0 15px}
+.hero p{line-height:1.7;color:#e2eaf4}
+.btn{display:inline-block;background:#e9b942;color:#071d3b;padding:13px 22px;border-radius:7px;text-decoration:none;font-weight:bold;margin:8px 4px}
+section{padding:45px 7%}
+h2{text-align:center;color:#092c53}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;padding:22px;border-radius:12px;box-shadow:0 3px 15px #00000010}
+.card h3{color:#12558b}
+.card p{line-height:1.6;color:#536174}
+.tag{color:#16764a;font-weight:bold;font-size:13px}
+form{max-width:550px;margin:auto;background:white;padding:25px;border-radius:12px;box-shadow:0 3px 15px #00000010}
+input,select,textarea{width:100%;padding:13px;margin:9px 0;border:1px solid #ccd5df;border-radius:6px;font-size:15px}
+button{background:#0c4779;color:white;padding:14px;border:0;border-radius:6px;width:100%;font-size:16px;font-weight:bold}
+.note{background:#fff5d9;padding:15px;border-radius:8px;line-height:1.6}
+footer{background:#071d3b;color:white;text-align:center;padding:28px;line-height:1.8}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">GLOBAL OPPORTUNITY HUB</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#scholarships">Scholarships</a>
+<a href="#jobs">Jobs</a>
+<a href="#apply">Apply</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>Your Future Has No Borders</h1>
+<p>Discover international scholarships, global job opportunities and guidance to help you build your future abroad.</p>
+<a class="btn" href="#scholarships">Explore Scholarships</a>
+<a class="btn" href="#jobs">Find Jobs</a>
+</div>
+
+<section id="scholarships">
+<h2>International Scholarships</h2>
+<div class="cards">
+<div class="card">
+<h3>Undergraduate Scholarships</h3>
+<p>Explore funding opportunities for students seeking bachelor's degree programmes abroad.</p>
+<span class="tag">STUDENT OPPORTUNITIES</span>
+</div>
+<div class="card">
+<h3>Postgraduate Scholarships</h3>
+<p>Find opportunities for master's and postgraduate studies at international institutions.</p>
+<span class="tag">HIGHER EDUCATION</span>
+</div>
+<div class="card">
+<h3>Fully Funded Opportunities</h3>
+<p>Explore scholarships that may cover tuition, accommodation and other study expenses.</p>
+<span class="tag">FUNDING OPPORTUNITIES</span>
+</div>
+</div>
+</section>
+
+<section id="jobs">
+<h2>International Job Opportunities</h2>
+<div class="cards">
+<div class="card">
+<h3>IT & Technology</h3>
+<p>Explore international technology, programming and computer-related career opportunities.</p>
+</div>
+<div class="card">
+<h3>Hospitality & Tourism</h3>
+<p>Discover opportunities in hotels, restaurants and tourism industries.</p>
+</div>
+<div class="card">
+<h3>General Employment</h3>
+<p>Explore international vacancies across different professional fields.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>How It Works</h2>
+<div class="cards">
+<div class="card"><h3>01. Register</h3><p>Submit your details and tell us what opportunity you are looking for.</p></div>
+<div class="card"><h3>02. Get Guidance</h3><p>Receive assistance finding relevant opportunities and preparing applications.</p></div>
+<div class="card"><h3>03. Apply</h3><p>Review eligibility requirements and apply through the official institution or employer.</p></div>
+</div>
+</section>
+
+<section id="apply">
+<h2>Start Your Application Journey</h2>
+<p style="text-align:center">Complete the enquiry form below.</p>
+<form id="applicationForm">
+<input id="name" placeholder="Your full name" required>
+<input id="email" type="email" placeholder="Your email address" required>
+<select id="country" required>
+<option value="">Preferred destination</option>
+<option>United States</option>
+<option>United Kingdom</option>
+<option>Canada</option>
+<option>Germany</option>
+<option>Australia</option>
+<option>Other</option>
+</select>
+<select id="interest" required>
+<option value="">What are you looking for?</option>
+<option>Scholarship</option>
+<option>International Job</option>
+<option>Both</option>
+</select>
+<textarea id="details" placeholder="Tell us about your education, skills or goals"></textarea>
+<button type="submit">Submit Enquiry</button>
+</form>
+<p style="text-align:center">Submitting an enquiry does not guarantee admission, employment or funding.</p>
+</section>
+
+<section>
+<h2>Our Service Fee Policy</h2>
+<div class="note">
+We aim to make application guidance affordable. Any service fee will be disclosed before payment and will cover assistance services only. Official scholarship and job applications must be submitted through verified institutions or employers. Paying our service fee does not guarantee selection, employment or a scholarship.
+</div>
+</section>
+
+<footer>
+<strong>GLOBAL OPPORTUNITY HUB</strong>
+<p>Your Future Has No Borders.</p>
+<p>Connecting people with global opportunities.</p>
+<p>© 2026 Global Opportunity Hub. All rights reserved.</p>
+</footer>
+
+<script>
+document.getElementById("applicationForm").addEventListener("submit",function(e){
+e.preventDefault();
+const message="New enquiry\nName: "+document.getElementById("name").value+
+"\nEmail: "+document.getElementById("email").value+
+"\nDestination: "+document.getElementById("country").value+
+"\nInterest: "+document.getElementById("interest").value+
+"\nDetails: "+document.getElementById("details").value;
+const email="YOUR_EMAIL@gmail.com";
+window.location.href="mailto:"+email+"?subject=New Opportunity Enquiry&body="+encodeURIComponent(message);
+});
+</script>
+
+</body>
+  </html>
+  
